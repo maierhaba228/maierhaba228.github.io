@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <div class="nav">
+            <a href="#home"><span>首页</span></a>
+            <a href="#hobby"><span>我的爱好</span></a>
+            <a href="#album"><span>相册</span></a>
+            <a href="#message"><span>留言板</span></a>
+        </div>
+
+        <!-- 首页内容 -->
+        <section id="home" class="home">
+            <div class="avatar">
+                <img src="images/21.jpg" alt="个人头像">
+            </div>
+            <div class="main-info">
+                <div class="info">
+                    <h2>基本信息</h2>
+                    <p>姓名：MR</p>
+                    <p>年龄：19岁</p>
+                    <p>家乡：新疆喀什</p>
+                    <p>民族：维吾尔族</p>
+                    <p>电子邮箱：mraenba123@qq.com</p>
+                </div>
+                <div class="intro">
+                    <h2>个人介绍</h2>
+                    <p>我是一个性格开朗的女生，对工作充满热情，做事沉稳负责。善于与人沟通，在校期间积极参与社团与兼职活动，有一定的社会实践经验。</p>
+                    <p>我深知自己还有很多不足，我会不断地提升自己，改正自身的缺点，有毅力、待人真诚，有较强的为人处世能力和团体协作精神，能迅速适应各种环境，并融合其中。平时喜欢打羽毛球、听歌、运动，工作认真负责，积极主动，能吃苦耐劳。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 我的爱好 -->
+        <section id="hobby" style="display: none;">
+            <div class="hobby">
+                <div class="hobby-img">
+                    <img src="images/23.jpg" alt="爱好照片">
+                </div>
+                <div class="hobby-text">
+                    <h3>摄影</h3>
+                    <p>摄影是我记录生活的方式，我喜欢用镜头捕捉身边的美好，无论是风景还是人物，都能让我感受到生活的温度。</p>
+                    <h3>看书</h3>
+                    <p>看书是一种沉淀自我的过程，在书中我能领略不同的世界，收获知识与感悟，也让我的内心更加丰富。</p>
+                    <h3>听音乐</h3>
+                    <p>音乐是治愈心灵的良药，不同的旋律能表达不同的情绪，我喜欢在音乐中放松自己，寻找灵感。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 相册 -->
+        <section id="album" style="display: none;" class="album-section">
+            <h2>我的相册</h2>
+            <div class="album">
+                <img src="images/2.jpg" alt="相册图片1">
+                <img src="images/3.jpg" alt="相册图片2">
+                <img src="images/4.jpg" alt="相册图片3">
+                <img src="images/5.jpg" alt="相册图片4">
+                <img src="images/6.jpg" alt="相册图片5">
+                <img src="images/7.jpg" alt="相册图片6">
+                <img src="images/8.jpg" alt="相册图片7">
+                <img src="images/9.jpg" alt="相册图片8">
+                <img src="images/10.jpg" alt="相册图片9">
+                <img src="images/11.jpg" alt="相册图片10">
+                <img src="images/12.jpg" alt="相册图片11">
+                <img src="images/13.jpg" alt="相册图片12">
+                <img src="images/14.jpg" alt="相册图片13">
+                <img src="images/15.jpg" alt="相册图片14">
+                <img src="images/20.jpg" alt="相册图片15">
+                <img src="images/17.jpg" alt="相册图片16">
+                <img src="images/18.jpg" alt="相册图片17">
+                <img src="images/19.jpg" alt="相册图片18">
+            </div>
+        </section>
+
+        <!-- 留言板 -->
+        <section id="message" style="display: none;">
+            <div class="message-form-container">
+                <div class="message-form">
+                    <h2>给我留言</h2>
+                    <p class="form-description">欢迎留下您的宝贵意见或建议，我会认真阅读每一条留言。</p>
+                    
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" placeholder="请输入您的姓名" required>
+                        </div>
+                        
+                        <div class="form-group half-width">
+                            <label for="email">邮箱 *</label>
+                            <input type="email" id="email" placeholder="请输入您的邮箱" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">留言主题</label>
+                        <input type="text" id="subject" placeholder="请输入留言主题">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message-content">留言内容 *</label>
+                        <textarea id="message-content" placeholder="请输入您的留言内容..." rows="6" required></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label>留言类型</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" name="message-type" id="suggestion" value="建议" checked>
+                                    <label for="suggestion">建议</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="message-type" id="question" value="问题">
+                                    <label for="question">问题</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="message-type" id="cooperation" value="合作">
+                                    <label for="cooperation">合作</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group half-width">
+                            <label>是否希望回复</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" name="reply" id="reply-yes" value="是">
+                                    <label for="reply-yes">是</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="reply" id="reply-no" value="否" checked>
+                                    <label for="reply-no">否</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group terms">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">我已阅读并同意 <a href="#">隐私政策</a></label>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="submit-btn">提交留言</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>© 2025 我的个人网站 | Maierhaba</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
